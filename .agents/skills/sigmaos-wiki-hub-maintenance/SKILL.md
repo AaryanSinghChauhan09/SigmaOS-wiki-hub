@@ -1,6 +1,6 @@
 ---
 name: sigmaos-wiki-hub-maintenance
-description: Maintain SigmaOS-wiki-hub (sigmaos): Maintain SigmaOS-wiki-hub implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-wiki-hub (sigmaos): Maintain SigmaOS-wiki-hub implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-wiki-hub Maintenance & Parity Skill
