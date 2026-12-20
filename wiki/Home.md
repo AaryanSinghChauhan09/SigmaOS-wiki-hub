@@ -1,6 +1,6 @@
 # SigmaOS-wiki-hub
 
-SigmaOS -wiki-hub component.
+see docs/FUTURE_PLAN_DISTROS.md in the main.
 
 ## Overview
 
