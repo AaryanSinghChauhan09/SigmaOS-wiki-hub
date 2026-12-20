@@ -1,5 +1,6 @@
 [component]
 name = "wiki-hub"
+description = "see docs/FUTURE_PLAN_DISTROS.md in the main"
 id = "sigmaos-wiki-hub"
 kind = "component"
 license = "GPL-3.0-or-later"
