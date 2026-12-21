@@ -1,6 +1,6 @@
 # SigmaOS-wiki-hub Component Wiki
 
-SigmaOS SigmaOS-wiki-hub component
+Fleet wiki aggregator — page index build, search, browse by category, table of contents
 
 ## Overview
 
