@@ -1,6 +1,6 @@
 [component]
 name = "wiki-hub"
-description = "see docs/FUTURE_PLAN_DISTROS.md in the main"
+description = "Fleet wiki aggregator — page index build, search, browse by category, table of contents"
 id = "sigmaos-wiki-hub"
 kind = "component"
 license = "GPL-3.0-or-later"

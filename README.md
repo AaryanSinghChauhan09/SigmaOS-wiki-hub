@@ -1,6 +1,6 @@
 # SigmaOS-wiki-hub
 
-- **Description:** see docs/FUTURE_PLAN_DISTROS.md in the main
+- **Description:** Fleet wiki aggregator — page index build, search, browse by category, table of contents
 - **Kind:** component
 - **Language:** Rust · **Maturity:** unknown
 - **Implementation:** Rust crate — 2 source file(s), ~317 non-empty LOC
