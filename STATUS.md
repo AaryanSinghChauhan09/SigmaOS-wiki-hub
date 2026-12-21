@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS -wiki-hub component
+- **Description:** Fleet wiki aggregator — page index build, search, browse by category, table of contents
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `wiki-hub` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
