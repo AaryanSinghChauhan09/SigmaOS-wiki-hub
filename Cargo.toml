@@ -3,7 +3,7 @@ name = "sigmaos-wiki-hub"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS wiki hub — component documentation index and search"
+description = "Fleet wiki aggregator — page index build, search, browse by category, table of contents"
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
