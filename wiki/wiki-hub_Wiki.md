@@ -6,7 +6,7 @@ Fleet wiki aggregator — page index build, search, browse by category, table of
 
 SigmaOS-wiki-hub is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-wiki-hub`
 
 **Depends on:** (none)
 
