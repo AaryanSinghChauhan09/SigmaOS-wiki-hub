@@ -1,5 +1,5 @@
 [component]
-name = "wiki-hub"
+name = "SigmaOS-wiki-hub"
 description = "Fleet wiki aggregator — page index build, search, browse by category, table of contents"
 id = "sigmaos-wiki-hub"
 kind = "component"
