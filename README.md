@@ -2,9 +2,9 @@
 
 - **Description:** Fleet wiki aggregator — page index build, search, browse by category, table of contents
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~317 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-wiki-hub`
 
 ## Quick start
