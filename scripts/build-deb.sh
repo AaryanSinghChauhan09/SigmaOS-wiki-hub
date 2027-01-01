@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Fleet wiki aggregator — page index build, search, browse by category, table of contents
- Fleet wiki aggregator — page index build, search, browse by category, table of contents
+ SigmaOS component: Fleet wiki aggregator — page index build, search, browse by category, table of contents
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
