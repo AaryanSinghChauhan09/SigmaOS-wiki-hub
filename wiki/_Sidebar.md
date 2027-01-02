@@ -1,6 +1,7 @@
 ## SigmaOS-wiki-hub
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-wiki-hub — Development Plan
 - [wiki-hub_Wiki](wiki-hub_Wiki.md) — SigmaOS-wiki-hub Component Wiki
 
 ## Fleet
