@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! CLI for sigmaos-wiki-hub.
 
 use clap::{Parser, Subcommand};
